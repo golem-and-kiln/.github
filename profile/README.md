@@ -18,8 +18,8 @@
     <td valign="top">
       <h3><a href="https://github.com/sheeshfr-mods/FarCry-Sheesh-Mod">Far Cry — Sheesh! Mod</a></h3>
       <p>
-        <img src="https://img.shields.io/badge/Language-C%2B%2B-f34b7d?style=flat-square" alt="C++" />
-        <img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square" alt="GPL-3.0" />
+        <img src="https://raw.githubusercontent.com/sheeshfr-mods/.github/main/profile/badges/lang-cpp.svg" alt="C++" />
+        <img src="https://raw.githubusercontent.com/sheeshfr-mods/.github/main/profile/badges/license-gpl3.svg" alt="GPL-3.0" />
       </p>
       <p>A modern gameplay and quality-of-life overhaul for <b>Far Cry (2004)</b> built to make the classic run and feel great on modern PCs across GOG, Steam, and retail.</p>
       <p><b>Highlights:</b> True ADS combat, field bandage healing, modernized QoL systems, and extra interactive touches.</p>
