@@ -1,80 +1,63 @@
 <div align="center">
-  <h1>🎮 SheeshFr's Mods</h1>
-  <p><b>Game mods, quality-of-life overhauls, native PC ports &amp; clean-room console decompilations.</b></p>
-  <p>Vibe Coded by <a href="https://github.com/sheeshfr"><b>SheeshFr</b></a></p>
+  <img src="https://raw.githubusercontent.com/Golem-and-Kiln/.github/main/profile/assets/golem-and-kiln-logo.png" alt="Golem &amp; Kiln Logo" width="160" />
+  <h1>Golem &amp; Kiln</h1>
+  <p><b>A clean-room software preservation ecosystem splitting how classic games are rebuilt from how they are played.</b></p>
+  <p>Vibe coded by <a href="https://github.com/sheeshfr"><b>SheeshFr</b></a></p>
 </div>
 
 ---
 
-## Featured Public Release
+## One Ecosystem, Two Focused Apps
 
 <table>
   <tr>
-    <td width="160" align="center" valign="middle">
-      <a href="https://github.com/sheeshfr-mods/FarCry-Sheesh-Mod">
-        <img src="https://raw.githubusercontent.com/sheeshfr-mods/FarCry-Sheesh-Mod/main/logo.png" alt="Far Cry — Sheesh! Mod Logo" width="128" />
-      </a>
+    <th align="center" width="50%">
+      <a href="https://github.com/Golem-and-Kiln/kiln">
+        <img src="https://raw.githubusercontent.com/Golem-and-Kiln/.github/main/profile/assets/kiln-logo.png" alt="Kiln Logo" width="124" /><br/>
+        <b>Kiln</b>
+      </a><br/>
+      <sub>The Forge &amp; Engineering Workbench (Windows Desktop)</sub>
+    </th>
+    <th align="center" width="50%">
+      <a href="https://github.com/Golem-and-Kiln/golem">
+        <img src="https://raw.githubusercontent.com/Golem-and-Kiln/.github/main/profile/assets/golem-logo.png" alt="Golem Logo" width="124" /><br/>
+        <b>Golem</b>
+      </a><br/>
+      <sub>The Handheld &amp; Living-Room Launcher (SteamOS / Linux &amp; Windows)</sub>
+    </th>
+  </tr>
+  <tr>
+    <td valign="top">
+      <p><b><a href="https://github.com/Golem-and-Kiln/kiln">Golem-and-Kiln/kiln</a></b> is where clean-room semantic C99 decompilations, native Windows PC ports, and mods are built.</p>
+      <ul>
+        <li><b>Semantic C99 Decompilation:</b> Multi-platform tracking across <b>N64</b>, <b>PlayStation 1</b>, <b>PlayStation 2</b>, and <b>Win32 PC</b> against read-only truth oracles.</li>
+        <li><b>Native PC Ports &amp; Siloed Mods:</b> Automated boilerplate/stub auditing, unified <code>mods/</code> A→Z folders, and 30-second live smoke-testing.</li>
+        <li><b>Reusable Blueprints:</b> Standardized <code>F1</code> overlay, Modern Movement, Mouse Menus, 4 Quick Slots, and N64 Controller/Rumble Pak specs.</li>
+        <li><b>Unified Toolchain &amp; Publishing:</b> Manages Ghidra, LLVM-MinGW, N64Recomp/RT64, PsyCross, PS2Recomp, and serves builds/saves to <b>Golem</b>.</li>
+      </ul>
     </td>
     <td valign="top">
-      <h3><a href="https://github.com/sheeshfr-mods/FarCry-Sheesh-Mod">Far Cry — Sheesh! Mod</a></h3>
-      <p>
-        <img src="https://raw.githubusercontent.com/sheeshfr-mods/.github/main/profile/badges/lang-cpp.svg" alt="C++" />
-        <img src="https://raw.githubusercontent.com/sheeshfr-mods/.github/main/profile/badges/license-gpl3.svg" alt="GPL-3.0" />
-      </p>
-      <p>A modern gameplay and quality-of-life overhaul for <b>Far Cry (2004)</b> built to make the classic run and feel great on modern PCs across GOG, Steam, and retail.</p>
-      <p><b>Highlights:</b> True ADS combat, field bandage healing, modernized QoL systems, and extra interactive touches.</p>
+      <p><b><a href="https://github.com/Golem-and-Kiln/golem">Golem-and-Kiln/golem</a></b> is where you install, organize, and play those ports with full controller navigation.</p>
+      <ul>
+        <li><b>Controller-First Library &amp; Catalog:</b> Tuned for Steam Deck &amp; Legion Go S — 100% navigable with Stick / D-Pad (<code>A</code>/<code>B</code>, <code>R-Stick</code> scroll, <code>L1</code>/<code>R1</code> toggle).</li>
+        <li><b>Read-Only ROM Pairing:</b> Drop your legally owned ROMs/ISOs into <code>ROMs/</code>; Golem appraises headers read-only without dumping or altering files.</li>
+        <li><b>GE-Proton &amp; Steam Gaming Mode:</b> One-click <b>Add Steam Shortcut</b> integration and clean single-slot <code>proton-latest</code> management.</li>
+        <li><b>Sacred Local Storage &amp; Dev Sync:</b> Keeps <code>ROMs/</code>, <code>Saves/</code>, and <code>controls/</code> safe across updates, with optional Developer Mode PIN/wired sync to <b>Kiln</b>.</li>
+      </ul>
     </td>
   </tr>
 </table>
 
-<div align="center">
-  <table>
-    <tr>
-      <td width="50%"><img src="https://raw.githubusercontent.com/sheeshfr-mods/FarCry-Sheesh-Mod/main/screenshots/main_menu.jpg" alt="Far Cry Sheesh Mod Main Menu" width="100%" /></td>
-      <td width="50%"><img src="https://raw.githubusercontent.com/sheeshfr-mods/FarCry-Sheesh-Mod/main/screenshots/true_ads.jpg" alt="True ADS Combat" width="100%" /></td>
-    </tr>
-    <tr>
-      <td width="50%"><img src="https://raw.githubusercontent.com/sheeshfr-mods/FarCry-Sheesh-Mod/main/screenshots/field_bandage.jpg" alt="Field Bandage Healing" width="100%" /></td>
-      <td width="50%"><img src="https://raw.githubusercontent.com/sheeshfr-mods/FarCry-Sheesh-Mod/main/screenshots/pet_the_pigs.jpg" alt="Pet the Boars" width="100%" /></td>
-    </tr>
-  </table>
-</div>
+---
+
+## Game Decompilations &amp; PC Ports
+
+Clean-room decompilation and PC port repositories will be published directly to this organization over time so **Golem** users can browse and download releases cleanly (paired locally with their own lawfully owned game copies).
+
+> **Status:** *No public decompilation or PC port repositories are available yet — check back soon.*
 
 ---
 
-## In the Lab
+## Clean-Room &amp; License Notice
 
-*Nothing in the lab right now — check back soon.*
-
----
-
-## Other Projects
-
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <a href="https://sheesh.gg">
-        <img src="https://sheesh.gg/assets/sheesh.png" alt="sheesh.gg Logo" height="64" />
-      </a>
-      <br />
-      <a href="https://sheesh.gg"><b>sheesh.gg</b></a>
-      <p>Main hub, blog &amp; web home for SheeshFr.</p>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="https://github.com/sheeshfr-utilities">
-        <img src="https://avatars.githubusercontent.com/u/362146968?v=4" alt="SheeshFr's Utilities Logo" width="64" height="64" />
-      </a>
-      <br />
-      <a href="https://github.com/sheeshfr-utilities"><b>SheeshFr's Utilities</b></a>
-      <p>Focused, zero-bloat PC &amp; controller utilities.</p>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="https://github.com/sheesh-dot-gg">
-        <img src="https://avatars.githubusercontent.com/u/362146707?v=4" alt="sheesh-dot-gg Logo" width="64" height="64" />
-      </a>
-      <br />
-      <a href="https://github.com/sheesh-dot-gg"><b>sheesh-dot-gg</b></a>
-      <p>Self-hosted web tools, Cedar &amp; creative web projects.</p>
-    </td>
-  </tr>
-</table>
+No retail ROMs, disc images, copyrighted game assets, or compiled game binaries are distributed by **Golem &amp; Kiln**. Both **Golem** and **Kiln** are licensed under the **GNU General Public License v3.0**.
