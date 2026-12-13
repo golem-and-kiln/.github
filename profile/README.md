@@ -7,28 +7,22 @@
 
 <br />
 
-<img src="https://raw.githubusercontent.com/Golem-and-Kiln/.github/main/profile/assets/golem-logo.png" alt="Golem Logo" width="116" align="left" />
+<p><strong><a href="https://github.com/Golem-and-Kiln/golem">Golem</a> — Handheld &amp; Living-Room Runtime</strong></p>
 
-### [Golem](https://github.com/Golem-and-Kiln/golem)
+Built in C# / .NET 8 and Avalonia 11 for SteamOS, Linux handhelds, and Windows, **Golem** acts as the end-user launcher and catalog client. It resolves game releases directly from GitHub, performs strictly read-only header/serial appraisal against user-supplied media (`ROMs/`), isolates active memcard data (`Saves/`) and per-game bindings (`controls/`) from binary updates (`releases/`), manages a single-slot `GE-Proton` runtime with X11/Gamescope focus handoff and Steam `shortcuts.vdf` registration on Linux, and supports full stick/D-pad navigation throughout.
 
-**Golem** is the controller-first player app for SteamOS, Linux handhelds, and Windows living-room PCs. Point it at your lawfully owned ROMs or disc images—read-only, never dumped or modified—and browse releases straight from a unified library and catalog built to be navigated end-to-end with a thumbstick and D-pad. It handles GE-Proton runtimes, Steam Gaming Mode shortcuts, and safe local save storage automatically, while developers can toggle Developer Mode to sync test builds, saves, and logs directly from a PC running Kiln.
+<p><strong><a href="https://github.com/Golem-and-Kiln/kiln">Kiln</a> — Decompilation &amp; Port Engineering Workbench</strong></p>
 
-<br clear="left" />
-<br />
+Where Golem runs finished ports, **Kiln** orchestrates building them on Windows. It tracks multi-platform semantic C99 decompilation across N64, PlayStation 1, PlayStation 2, and Win32 PC against read-only static-recompilation truth oracles (`recomp/`), enforces strict host-x64 vs. guest-RDRAM pointer safety and batch Clang/shadow verification, coordinates native x64 PC ports with standardized prerequisite blueprints (Dear ImGui `F1` overlay, mouse-enabled menus, N64 Controller/Rumble Pak emulation, portable user-data confinement) and deterministic `A → Z` siloed `mods/`, manages external toolchains (Ghidra, LLVM-MinGW, N64Recomp/RT64, PsyCross, PS2Recomp), and prepares sanitized clean-room source drops.
 
-<img src="https://raw.githubusercontent.com/Golem-and-Kiln/.github/main/profile/assets/kiln-logo.png" alt="Kiln Logo" width="116" align="right" />
+<p><strong>Golem.Sync — Cross-Platform Protocol &amp; Developer Link</strong></p>
 
-### [Kiln](https://github.com/Golem-and-Kiln/kiln)
+Both applications share a common .NET library (`Golem.Sync`) providing UDP peer discovery, local HTTP streaming over Kestrel, file-indexed delta package transfers, and safe two-way save staging. Enabling Developer Mode in Golem pairs a handheld cleanly with Kiln over LAN or wired link-local Ethernet for live build pushes, save synchronization, and structured crash/diagnostic capture.
 
-Where Golem brings preserved games to the screen, **Kiln** is the Windows engineering workbench that forges them. It organizes multi-platform semantic C99 decompilations across N64, PlayStation 1, PlayStation 2, and Win32 PC against read-only truth oracles, coordinates native Windows PC ports, manages toolchains and reusable blueprints, keeps gameplay mods cleanly siloed, and packages finished builds ready for Golem.
+<p><strong>Decompilations &amp; PC Ports</strong></p>
 
-<br clear="right" />
-<br />
-
-### Decompilations &amp; PC Ports
-
-Clean-room decompilation and PC port repositories will be published directly to this organization over time so **Golem** users can browse and download them in one click (paired locally with their own legally owned game copies). *None are publicly available yet—check back soon.*
+Clean-room decompilation and PC port repositories will be published directly to this organization over time for discovery and download inside **Golem** (paired locally with lawfully owned game copies). *No public game repositories are available yet — check back soon.*
 
 ---
 
-<sub>No retail ROMs, disc images, copyrighted game assets, or compiled binaries are distributed here. **Golem** and **Kiln** are licensed under the GNU General Public License v3.0.</sub>
+<sub>No retail ROMs, disc images, copyrighted game assets, or compiled binaries are distributed by **Golem &amp; Kiln**. Both projects are licensed under the GNU General Public License v3.0.</sub>
