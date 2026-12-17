@@ -24,7 +24,7 @@ Both applications share a common .NET library (`Golem.Sync`) providing UDP peer 
 Each game repository in this organization is cleanly separated into two top-level folders so anyone inspecting, appraising, or building from source can distinguish the vanilla decompilation from PC port and mod work:
 
 - **Kiln Decomp/** — Clean-room vanilla semantic C99 decompilation (src/, include/, config/, docs/, ridge/) built in **Kiln**.
-- **Modded PC Port/** — Native PC port source, HAL, patches, CMake build configuration, and siloed mods/ for **Golem** (paired locally with lawfully owned game copies).
+- **Golem PC Port/** — Native PC port source, HAL, patches, CMake build configuration, and siloed mods/ for **Golem** (paired locally with lawfully owned game copies).
 ---
 
 <sub>No retail ROMs, disc images, copyrighted game assets, or compiled binaries are distributed by **Golem &amp; Kiln**. Both projects are licensed under the GNU General Public License v3.0.</sub>
