@@ -21,7 +21,7 @@ Where Golem runs finished ports, **Kiln** orchestrates building them on Windows.
     <p>
       <a href="https://github.com/Golem-and-Kiln/N64-007-the-world-is-not-enough"><img src="https://raw.githubusercontent.com/Golem-and-Kiln/N64-007-the-world-is-not-enough/main/.github/cover.jpg" alt="007: The World Is Not Enough" width="180" /></a>
     </p>
-  <!-- FINISHED_GAMES_END -->
+    <!-- FINISHED_GAMES_END -->
 </div>
 ---
 
