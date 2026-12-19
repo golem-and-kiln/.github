@@ -9,7 +9,7 @@
 
 <p><strong><a href="https://github.com/Golem-and-Kiln/golem">Golem</a> — Handheld &amp; Living-Room Runtime</strong></p>
 
-Built in C# / .NET 8 and Avalonia 11 for SteamOS, Linux handhelds, and Windows, **Golem** acts as the end-user launcher and catalog client. It resolves game releases directly from GitHub, performs strictly read-only header/serial appraisal against user-supplied media (`ROMs/`), isolates active memcard data (`Saves/`) and per-game bindings (`controls/`) from binary updates (`releases/`), manages a single-slot `GE-Proton` runtime with X11/Gamescope focus handoff and Steam `shortcuts.vdf` registration on Linux, and supports full stick/D-pad navigation throughout.
+Built for Windows/Linux for your handheld PCs (Android support is unplanned, though I'd like it to exist one day), **Golem** is the launcher where you browse and play the ports. It downloads game releases and updates straight from GitHub, automatically pairs with the game files you drop into your `ROMs/` folder without ever modifying them, and keeps your saves and custom controls separate so updates never wipe your progress. On Linux handhelds it handles Proton and Steam Gaming Mode shortcuts for you, and the entire app is built to navigate with a controller.
 
 <p><strong><a href="https://github.com/Golem-and-Kiln/kiln">Kiln</a> — Decompilation &amp; Port Engineering Workbench</strong></p>
 
